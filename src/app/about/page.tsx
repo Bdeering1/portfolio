@@ -9,7 +9,7 @@ export default function About() {
 
       <div className="mb-10 text-base sm:text-lg">
         <p>
-          I'm a CS graduate with hands-on experience in Python, Javascript, Rust, and other languages. I like creating developer tools, deploying applications, and working with Linux.
+          I'm a CS graduate with hands-on experience in Python, Javascript, Rust, and other languages. I like creating AI workflows, deploying applications, and working with Linux.
         </p>
       </div>
 

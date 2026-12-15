@@ -75,6 +75,7 @@ const SKILLS: { field: string; skills: { skill: string; icon: IconType; color?: 
         { skill: 'linux', icon: SiLinux },
         { skill: 'git', icon: SiGit },
         { skill: 'neovim', icon: SiNeovim },
+        { skill: 'stripe', icon: SiStripe},
         { skill: 'aws amplify', icon: SiAwsamplify },
       ]
     }

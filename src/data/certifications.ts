@@ -35,12 +35,6 @@ const CERTIFICATIONS: {
       link: "https://www.freecodecamp.org/certification/bdeering/front-end-development-libraries",
   },
   {
-      institution: "LinkedIn Learning",
-      name: "Python Essential Training",
-      date: "January 2021",
-      link: "https://www.linkedin.com/learning/certificates/c47c8fd656e8f65466c10a2f12444d7a27677d71995542f856e697f4784a181e?trk=backfilled_certificate&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BkMqbuHsWTdK8akgCmT%2BPVg%3D%3D",
-  },
-  {
       institution: "FreeCodeCamp",
       name: "Javascript Alogorithms and Data Structures",
       date: "December 2020",
