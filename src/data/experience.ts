@@ -23,9 +23,9 @@ const PAST_ROLES: {
     company: 'Genrep Limited',
     role: 'Information Technology Specialist',
     description: [
-      'Build Power Apps and Office 365 automations replacing manual PDF-based reporting with digital forms and structured data retrieval, integrating with existing enterprise infrastructure.',
-      'Lead evaluation and migration of company devices to a new MDM platform, from requirements analysis through full deployment.',
-      'Manage Microsoft Active Directory and Microsoft 365 accounts, licenses, and device configurations.'
+      'Built Power Apps and Office 365 automations replacing manual PDF-based reporting with digital forms and structured data retrieval, integrating with existing enterprise infrastructure.',
+      'Led evaluation and migration of company devices to a new MDM platform, from requirements analysis through full deployment.',
+      'Managed Microsoft Active Directory and Microsoft 365 accounts, licenses, and device configurations.'
     ],
     startDate: 'January 2026',
     endDate: 'June 2026',
@@ -98,7 +98,7 @@ const PAST_ROLES: {
   },
   {
     company: 'University of Guelph',
-    role: 'Remove Learning Systems Support (Co-op)',
+    role: 'Remote Learning Systems Support (Co-op)',
     description: [
       'Facilitated the transition of university level courses into a remote learning environment by implementing course modules and content using D2L’s Brightspace, ensuring AODA compliance.',
       'Provided professors with technical consultation services and training for Zoom, MS Teams, and Teams Live.',
@@ -108,7 +108,7 @@ const PAST_ROLES: {
     endDate: 'December 2020',
   },
   {
-    company: 'Guelph Hockeuy Referees Association',
+    company: 'Guelph Hockey Referees Association',
     role: 'Hockey Official',
     description: [
         'Ensured games ran smoothly by enforcing proper regulations and protocol, resolved disputes, communicated professionally with players and coaches.',
