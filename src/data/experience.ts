@@ -7,6 +7,19 @@ const PAST_ROLES: {
   important?: boolean
 }[] = [
   {
+    company: 'PheedLoop Inc',
+    role: 'Software Engineer',
+    description: [
+      'Design and build, with one other engineer, a platform to spin up isolated multi-repo environments, allowing engineers and AI agents to work on many tasks in parallel. This helped to triple PRs merged per engineer.',
+      'Build full-stack features as the top contributor to the rewrite of a SaaS admin app used by over 1,000 organizations, in Django, PostgreSQL, React and Next.js, including Stripe payment and refund flows.',
+      'Design and implement the incremental migration from a legacy app to the rewritten version, with cross-domain sign-in and legacy pages embedded in the new app.',
+      'Achieve the second highest output of 14 engineers, with over 500 pull requests merged or reviewed in six months, using an agentic coding harness with custom skills and a self-built orchestration layer.'
+    ],
+    startDate: 'June 2026',
+    endDate: 'Now',
+    important: true,
+  },
+  {
     company: 'Genrep Limited',
     role: 'Information Technology Specialist',
     description: [
@@ -15,7 +28,7 @@ const PAST_ROLES: {
       'Manage Microsoft Active Directory and Microsoft 365 accounts, licenses, and device configurations.'
     ],
     startDate: 'January 2026',
-    endDate: 'Now',
+    endDate: 'June 2026',
     important: true,
   },
   {
@@ -25,7 +38,7 @@ const PAST_ROLES: {
       'Manage audio for front of house or on-stage monitors and aid handle event setup and teardown tasks at the Flato Markham Theatre.',
     ],
     startDate: 'February 2026',
-    endDate: 'Now',
+    endDate: 'December 2026',
   },
   {
     company: 'Rexdale Alliance Church',
@@ -35,7 +48,7 @@ const PAST_ROLES: {
         'Manage audio equalization, dynamics, and levels in house, monitors, and livestream.',
     ],
     startDate: 'December 2024',
-    endDate: 'Now',
+    endDate: 'June 2026',
   },
   {
     company: 'Rexdale Alliance Church',
@@ -60,7 +73,6 @@ const PAST_ROLES: {
     ],
     startDate: 'July 2023',
     endDate: 'September 2023',
-    important: true,
   },
   {
     company: 'Bastian Solutions',

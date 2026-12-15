@@ -5,6 +5,7 @@ import {
   SiCsharp,
   SiCss3,
   SiCplusplus,
+  SiDjango,
   SiDocker,
   SiDotnet,
   SiFlask,
@@ -24,7 +25,9 @@ import {
   SiRedux,
   SiRust,
   SiSass,
+  SiStripe,
   SiTailwindcss,
+  SiTerraform,
   SiTypescript,
   SiWordpress,
 } from '@icons-pack/react-simple-icons'
@@ -34,12 +37,12 @@ const SKILLS: { field: string; skills: { skill: string; icon: IconType; color?: 
     {
       field: 'Frontend',
       skills: [
-        { skill: 'html', icon: SiHtml5 },
-        { skill: 'css', icon: SiCss3 },
         { skill: 'javascript', icon: SiJavascript },
         { skill: 'typescript', icon: SiTypescript },
         { skill: 'react', icon: SiReact },
         { skill: 'redux', icon: SiRedux },
+        { skill: 'html', icon: SiHtml5 },
+        { skill: 'css', icon: SiCss3 },
         { skill: 'sass', icon: SiSass },
         { skill: 'tailwind', icon: SiTailwindcss },
         { skill: 'nextjs', icon: SiNextdotjs },
@@ -49,19 +52,20 @@ const SKILLS: { field: string; skills: { skill: string; icon: IconType; color?: 
     {
       field: 'Backend',
       skills: [
+        { skill: 'python', icon: SiPython },
+        { skill: 'nodejs', icon: SiNodedotjs },
+        { skill: 'rust', icon: SiRust },
+        { skill: 'go', icon: SiGo },
         { skill: 'c', icon: SiC },
         { skill: 'c++', icon: SiCplusplus },
         { skill: 'csharp', icon: SiCsharp },
-        { skill: 'go', icon: SiGo },
-        { skill: 'rust', icon: SiRust },
-        { skill: 'python', icon: SiPython },
-        { skill: 'aws amplify', icon: SiAwsamplify },
-        { skill: 'nodejs', icon: SiNodedotjs },
         { skill: '.NET', icon: SiDotnet },
+        { skill: 'django', icon: SiDjango },
         { skill: 'flask', icon: SiFlask },
         { skill: 'mongodb', icon: SiMongodb },
         { skill: 'postgresql', icon: SiPostgresql },
         { skill: 'docker', icon: SiDocker },
+        { skill: 'terraform', icon: SiTerraform },
       ],
     },
     {
@@ -71,6 +75,7 @@ const SKILLS: { field: string; skills: { skill: string; icon: IconType; color?: 
         { skill: 'linux', icon: SiLinux },
         { skill: 'git', icon: SiGit },
         { skill: 'neovim', icon: SiNeovim },
+        { skill: 'aws amplify', icon: SiAwsamplify },
       ]
     }
   ]
