@@ -41,12 +41,8 @@ export default function Projects() {
                     <TooltipProvider>
                       <Tooltip>
                         <TooltipTrigger asChild>
-                          <p className="font-heading flex items-center gap-1.5 text-lg">
-                            <Download
-                              className="size-5"
-                              strokeWidth={2.5}
-                              aria-hidden
-                            />
+                          <p className="flex items-center gap-1">
+                            <Download className="size-4" aria-hidden />
                             {project.downloads}
                             <span className="sr-only">crates.io downloads</span>
                           </p>
