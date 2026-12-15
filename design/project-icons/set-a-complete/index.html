@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><style>
+    body {
+      margin: 0;
+      color: var(--foreground, #222);
+      font-family: var(--font-sans, Arial);
+    }
+    * {
+      box-sizing: border-box;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px 12px;
+    }
+    h2 {
+      font-size: 14px;
+      font-weight: 600;
+      margin: 0 0 8px;
+    }
+    .sheet {
+      padding: 12px;
+      background: #ffedd5;
+      border-radius: var(--radius, 8px);
+    }
+    .icon {
+      width: 100%;
+      aspect-ratio: 1;
+    }
+    .icon > img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .sprite {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      position: relative;
+    }
+    .sprite img {
+      position: absolute;
+      height: 100%;
+      width: 300%;
+      max-width: none;
+      top: 0;
+    }
+    .polykill img {
+      left: -100%;
+    }
+    .lemur img {
+      left: -200%;
+    }
+    .small {
+      width: 64px;
+      margin: 12px auto 0;
+    }
+    .small .icon {
+      width: 64px;
+      height: 64px;
+    }
+    button {
+      font: inherit;
+      background: transparent;
+      color: inherit;
+      border: 1px solid var(--border, #aaa);
+      border-radius: 4px;
+      padding: 8px 12px;
+      margin-bottom: 16px;
+      cursor: pointer;
+    }
+    .dark .sheet {
+      background: #1c2a40;
+    }
+    .dark .icon {
+      filter: invert(1);
+    }
+    p {
+      font-size: 12px;
+      line-height: 1.6;
+      color: var(--muted-foreground, #777);
+    }
+    @media (max-width: 480px) {
+      .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }</style
+  ><button
+    onclick="document.body.classList.toggle('dark');this.textContent=document.body.classList.contains('dark')?'Light background':'Dark background'"
+  >
+    Dark background
+  </button>
+  <div class="grid">
+    <section>
+      <h2>Golem</h2>
+      <div class="sheet">
+        <div class="icon" role="img" aria-label="Golem icon">
+          <img
+            src="/Users/bryndeering/.t3/worktrees/portfolio-v2/t3-1b01315c-49e62ad509deb400/design/project-icons/set-a-complete/golem.png"
+            alt=""
+          />
+        </div>
+        <div class="small">
+          <div class="icon">
+            <img
+              src="/Users/bryndeering/.t3/worktrees/portfolio-v2/t3-1b01315c-49e62ad509deb400/design/project-icons/set-a-complete/golem.png"
+              alt=""
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>Polykill</h2>
+      <div class="sheet">
+        <div class="icon" role="img" aria-label="Polykill icon">
+          <div class="sprite polykill">
+            <img
+              src="/Users/bryndeering/.t3/worktrees/portfolio-v2/t3-1b01315c-49e62ad509deb400/design/project-icons/set-a-complete/approved-emblems.png"
+              alt=""
+            />
+          </div>
+        </div>
+        <div class="small">
+          <div class="icon">
+            <div class="sprite polykill">
+              <img
+                src="/Users/bryndeering/.t3/worktrees/portfolio-v2/t3-1b01315c-49e62ad509deb400/design/project-icons/set-a-complete/approved-emblems.png"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>Lemur</h2>
+      <div class="sheet">
+        <div class="icon" role="img" aria-label="Lemur icon">
+          <div class="sprite lemur">
+            <img
+              src="/Users/bryndeering/.t3/worktrees/portfolio-v2/t3-1b01315c-49e62ad509deb400/design/project-icons/set-a-complete/approved-emblems.png"
+              alt=""
+            />
+          </div>
+        </div>
+        <div class="small">
+          <div class="icon">
+            <div class="sprite lemur">
+              <img
+                src="/Users/bryndeering/.t3/worktrees/portfolio-v2/t3-1b01315c-49e62ad509deb400/design/project-icons/set-a-complete/approved-emblems.png"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>Mandelbrot</h2>
+      <div class="sheet">
+        <div class="icon" role="img" aria-label="Mandelbrot icon">
+          <img
+            src="/Users/bryndeering/.t3/worktrees/portfolio-v2/t3-1b01315c-49e62ad509deb400/design/project-icons/set-a-complete/mandelbrot.png"
+            alt=""
+          />
+        </div>
+        <div class="small">
+          <div class="icon">
+            <img
+              src="/Users/bryndeering/.t3/worktrees/portfolio-v2/t3-1b01315c-49e62ad509deb400/design/project-icons/set-a-complete/mandelbrot.png"
+              alt=""
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>Lucida</h2>
+      <div class="sheet">
+        <div class="icon" role="img" aria-label="Lucida icon">
+          <img
+            src="/Users/bryndeering/.t3/worktrees/portfolio-v2/t3-1b01315c-49e62ad509deb400/design/project-icons/set-a-complete/lucida.png"
+            alt=""
+          />
+        </div>
+        <div class="small">
+          <div class="icon">
+            <img
+              src="/Users/bryndeering/.t3/worktrees/portfolio-v2/t3-1b01315c-49e62ad509deb400/design/project-icons/set-a-complete/lucida.png"
+              alt=""
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>Visual Sorting</h2>
+      <div class="sheet">
+        <div class="icon" role="img" aria-label="Visual Sorting icon">
+          <img
+            src="/Users/bryndeering/.t3/worktrees/portfolio-v2/t3-1b01315c-49e62ad509deb400/design/project-icons/set-a-complete/visual-sorting.png"
+            alt=""
+          />
+        </div>
+        <div class="small">
+          <div class="icon">
+            <img
+              src="/Users/bryndeering/.t3/worktrees/portfolio-v2/t3-1b01315c-49e62ad509deb400/design/project-icons/set-a-complete/visual-sorting.png"
+              alt=""
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>Console Menu</h2>
+      <div class="sheet">
+        <div class="icon" role="img" aria-label="Console Menu icon">
+          <img
+            src="/Users/bryndeering/.t3/worktrees/portfolio-v2/t3-1b01315c-49e62ad509deb400/design/project-icons/set-a-complete/console-menu.png"
+            alt=""
+          />
+        </div>
+        <div class="small">
+          <div class="icon">
+            <img
+              src="/Users/bryndeering/.t3/worktrees/portfolio-v2/t3-1b01315c-49e62ad509deb400/design/project-icons/set-a-complete/console-menu.png"
+              alt=""
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <p>
+    Set A with Golem option 3. Small previews use a 64px canvas. The cream and
+    navy backgrounds belong to this preview.
+  </p>
+</html>
