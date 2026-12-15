@@ -1,5 +1,13 @@
+import { Download } from 'lucide-react'
+
 import PROJECTS from '@/data/projects'
 import { AspectRatio } from '@/components/ui/aspect-ratio'
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipProvider,
+  TooltipTrigger,
+} from '@/components/ui/tooltip'
 
 export default function Projects() {
   return (
@@ -25,9 +33,25 @@ export default function Projects() {
               </AspectRatio>
 
               <div className="text-main-foreground font-base mt-5">
-                <h2 className="font-heading text-xl sm:text-2xl">
-                  {project.name}
-                </h2>
+                <div className="flex items-center justify-between gap-4">
+                  <h2 className="font-heading text-xl sm:text-2xl">
+                    {project.name}
+                  </h2>
+                  {project.downloads && (
+                    <TooltipProvider>
+                      <Tooltip>
+                        <TooltipTrigger asChild>
+                          <p className="flex items-center gap-1">
+                            <Download className="size-4" aria-hidden />
+                            {project.downloads}
+                            <span className="sr-only">crates.io downloads</span>
+                          </p>
+                        </TooltipTrigger>
+                        <TooltipContent>crates.io downloads</TooltipContent>
+                      </Tooltip>
+                    </TooltipProvider>
+                  )}
+                </div>
 
                 <p className="mt-2">{project.description}</p>
 

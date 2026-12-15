@@ -1,6 +1,6 @@
 import {
   type IconType,
-  SiAwsamplify,
+  SiAmazonaws,
   SiC,
   SiCsharp,
   SiCss3,
@@ -8,6 +8,7 @@ import {
   SiDjango,
   SiDocker,
   SiDotnet,
+  SiElixir,
   SiFlask,
   SiGit,
   SiGnubash,
@@ -19,6 +20,7 @@ import {
   SiNeovim,
   SiNextdotjs,
   SiNodedotjs,
+  SiPhp,
   SiPostgresql,
   SiPython,
   SiReact,
@@ -32,53 +34,58 @@ import {
   SiWordpress,
 } from '@icons-pack/react-simple-icons'
 
+import { SiClaude } from '@/components/icons/claude'
+
 const SKILLS: { field: string; skills: { skill: string; icon: IconType; color?: string }[] }[] =
   [
     {
-      field: 'Frontend',
-      skills: [
-        { skill: 'javascript', icon: SiJavascript },
-        { skill: 'typescript', icon: SiTypescript },
-        { skill: 'react', icon: SiReact },
-        { skill: 'redux', icon: SiRedux },
-        { skill: 'html', icon: SiHtml5 },
-        { skill: 'css', icon: SiCss3 },
-        { skill: 'sass', icon: SiSass },
-        { skill: 'tailwind', icon: SiTailwindcss },
-        { skill: 'nextjs', icon: SiNextdotjs },
-        { skill: 'wordpress', icon: SiWordpress },
-      ],
-    },
-    {
-      field: 'Backend',
+      field: 'Languages',
       skills: [
         { skill: 'python', icon: SiPython },
-        { skill: 'nodejs', icon: SiNodedotjs },
+        { skill: 'javascript', icon: SiJavascript },
+        { skill: 'typescript', icon: SiTypescript },
         { skill: 'rust', icon: SiRust },
-        { skill: 'go', icon: SiGo },
         { skill: 'c', icon: SiC },
         { skill: 'c++', icon: SiCplusplus },
         { skill: 'csharp', icon: SiCsharp },
+        { skill: 'go', icon: SiGo },
+        { skill: 'php', icon: SiPhp },
+        { skill: 'elixir', icon: SiElixir },
+        { skill: 'html', icon: SiHtml5 },
+        { skill: 'css', icon: SiCss3 },
+      ],
+    },
+    {
+      field: 'Frameworks & Databases',
+      skills: [
+        { skill: 'postgresql', icon: SiPostgresql },
+        { skill: 'mongodb', icon: SiMongodb },
         { skill: '.NET', icon: SiDotnet },
         { skill: 'django', icon: SiDjango },
         { skill: 'flask', icon: SiFlask },
-        { skill: 'mongodb', icon: SiMongodb },
-        { skill: 'postgresql', icon: SiPostgresql },
-        { skill: 'docker', icon: SiDocker },
-        { skill: 'terraform', icon: SiTerraform },
+        { skill: 'nextjs', icon: SiNextdotjs },
+        { skill: 'react', icon: SiReact },
+        { skill: 'redux', icon: SiRedux },
+        { skill: 'tailwind', icon: SiTailwindcss },
+        { skill: 'sass', icon: SiSass },
       ],
     },
     {
       field: 'Other Tools',
       skills: [
-        { skill: 'bash', icon: SiGnubash },
-        { skill: 'linux', icon: SiLinux },
+        { skill: 'aws', icon: SiAmazonaws },
+        { skill: 'terraform', icon: SiTerraform },
+        { skill: 'docker', icon: SiDocker },
+        { skill: 'nodejs', icon: SiNodedotjs },
         { skill: 'git', icon: SiGit },
+        { skill: 'linux', icon: SiLinux },
+        { skill: 'bash', icon: SiGnubash },
+        { skill: 'stripe', icon: SiStripe },
+        { skill: 'wordpress', icon: SiWordpress },
+        { skill: 'claude code', icon: SiClaude },
         { skill: 'neovim', icon: SiNeovim },
-        { skill: 'stripe', icon: SiStripe},
-        { skill: 'aws amplify', icon: SiAwsamplify },
-      ]
-    }
+      ],
+    },
   ]
 
 export default SKILLS

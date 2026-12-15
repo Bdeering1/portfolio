@@ -4,6 +4,7 @@ const PROJECTS: {
   previewImage: string
   repoUrl: string
   liveLink: string
+  downloads?: string
 }[] = [
   {
     name: 'Golem',
@@ -17,6 +18,7 @@ const PROJECTS: {
     description: 'Remove dependencies and build artifacts from unused local projects.',
 
     liveLink: 'https://crates.io/crates/polykill',
+    downloads: '30k+',
     previewImage: '/polykill.png',
     repoUrl: 'https://github.com/Bdeering1/polykill',
   },

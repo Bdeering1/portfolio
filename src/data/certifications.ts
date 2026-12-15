@@ -36,7 +36,7 @@ const CERTIFICATIONS: {
   },
   {
       institution: "FreeCodeCamp",
-      name: "Javascript Alogorithms and Data Structures",
+      name: "Javascript Algorithms and Data Structures",
       date: "December 2020",
       link: "https://www.freecodecamp.org/certification/bdeering/javascript-algorithms-and-data-structures",
   },
