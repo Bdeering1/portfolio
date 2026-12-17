@@ -63,7 +63,7 @@ export default function Projects() {
                 </div>
               </div>
               <Image
-                className="size-20 shrink-0 object-cover sm:size-28 dark:invert"
+                className="size-20 shrink-0 translate-y-1 object-cover min-[601px]:translate-y-2 sm:size-28 dark:invert"
                 src={project.icon}
                 style={{ objectPosition: project.iconPosition }}
                 width={project.iconPosition ? 336 : 112}
