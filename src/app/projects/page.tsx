@@ -17,7 +17,7 @@ function ProjectLink({
 }) {
   return (
     <a
-      className="rounded-base border-foreground/25 hover:border-foreground focus-visible:outline-ring inline-flex items-center gap-2 border-2 px-3 py-1 text-sm transition-colors *:size-4 focus-visible:outline-2 focus-visible:outline-offset-2 sm:text-base"
+      className="rounded-base border-foreground/20 text-foreground/75 hover:border-foreground/60 hover:text-foreground focus-visible:outline-ring inline-flex items-center gap-2 border px-3 py-1 text-sm transition-colors *:size-4 focus-visible:outline-2 focus-visible:outline-offset-2 sm:text-base"
       href={href}
       target="_blank"
       rel="noopener noreferrer"
