@@ -20,8 +20,8 @@ export default function Projects() {
               className="border-foreground/20 flex min-w-0 flex-col border-t pt-5"
               key={project.repoUrl}
             >
-              <div className="flex min-h-16 items-start justify-between gap-4">
-                <div className="pt-2.5">
+              <div className="flex min-h-18 items-start justify-between gap-4">
+                <div className="flex flex-col items-start pt-2.5">
                   <h2 className="font-heading text-xl sm:text-2xl">
                     {project.name}
                   </h2>
