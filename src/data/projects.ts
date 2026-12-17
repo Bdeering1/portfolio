@@ -2,7 +2,7 @@ const PROJECTS: {
   name: string
   description: string
   icon: string
-  iconPosition?: 'center' | 'right'
+  iconPosition?: string
   repoUrl: string
   liveLink: string
   downloads?: string
@@ -31,7 +31,8 @@ const PROJECTS: {
     description: 'Experimental programming language written in Go.',
     liveLink: '',
     icon: '/project-icons/approved-emblems.png',
-    iconPosition: 'right',
+    // The Lemur emblem sits left of centre in the sheet's right third.
+    iconPosition: '97%',
     repoUrl: 'https://github.com/Bdeering1/lemur-lang',
   },
   {
