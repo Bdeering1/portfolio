@@ -10,7 +10,7 @@ export default function Projects() {
   return (
     <div>
       <h1 className="font-heading mb-8 text-2xl sm:text-4xl">Projects</h1>
-      <div className="grid grid-cols-1 gap-x-8 gap-y-7 min-[601px]:grid-cols-2 min-[601px]:gap-y-9">
+      <div className="grid grid-cols-1 gap-y-7 min-[601px]:gap-y-9">
         {PROJECTS.map((project) => {
           const liveLabel = project.liveLink.includes('crates.io')
             ? 'crates.io'
