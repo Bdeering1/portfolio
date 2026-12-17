@@ -1,82 +1,79 @@
-import { Download } from 'lucide-react'
+import { ArrowUpRight, Download } from 'lucide-react'
+import Image from 'next/image'
 
 import PROJECTS from '@/data/projects'
-import { AspectRatio } from '@/components/ui/aspect-ratio'
-import {
-  Tooltip,
-  TooltipContent,
-  TooltipProvider,
-  TooltipTrigger,
-} from '@/components/ui/tooltip'
+
+const PROJECT_LINK_CLASS =
+  'inline-flex min-h-8 items-center gap-1 text-xs font-semibold underline decoration-foreground/20 underline-offset-4 hover:decoration-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring'
 
 export default function Projects() {
   return (
     <div>
       <h1 className="font-heading mb-8 text-2xl sm:text-4xl">Projects</h1>
-
-      <div className="flex flex-col gap-5">
-        {PROJECTS.map((project, id) => {
+      <div className="grid grid-cols-1 gap-x-8 gap-y-7 min-[601px]:grid-cols-2 min-[601px]:gap-y-9">
+        {PROJECTS.map((project) => {
+          const liveLabel = project.liveLink.includes('crates.io')
+            ? 'crates.io'
+            : 'Try it'
           return (
-            <div
-              className="border-border shadow-shadow rounded-base bg-main border-2 p-4 sm:p-5"
-              key={id}
+            <article
+              className="border-foreground/20 flex min-w-0 flex-col border-t pt-5"
+              key={project.repoUrl}
             >
-              <AspectRatio
-                className="border-border shadow-shadow rounded-base -bottom-[2px]! border-2"
-                ratio={71 / 26}
-              >
-                <img
-                  className="rounded-img w-full"
-                  src={`${project.previewImage}`}
-                  alt={project.name}
-                />
-              </AspectRatio>
-
-              <div className="text-main-foreground font-base mt-5">
-                <div className="flex items-center justify-between gap-4">
-                  <h2 className="font-heading text-xl sm:text-2xl">
+              <div className="flex min-h-16 items-start justify-between gap-4">
+                <div className="pt-2.5">
+                  <h2 className="font-heading text-[21px] leading-tight tracking-[-0.025em]">
                     {project.name}
                   </h2>
                   {project.downloads && (
-                    <TooltipProvider>
-                      <Tooltip>
-                        <TooltipTrigger asChild>
-                          <p className="flex items-center gap-1">
-                            <Download className="size-4" aria-hidden />
-                            {project.downloads}
-                            <span className="sr-only">crates.io downloads</span>
-                          </p>
-                        </TooltipTrigger>
-                        <TooltipContent>crates.io downloads</TooltipContent>
-                      </Tooltip>
-                    </TooltipProvider>
+                    <span
+                      className="text-foreground/70 mt-1 inline-flex items-center gap-1 text-[11px]"
+                      title="crates.io downloads"
+                    >
+                      <Download className="size-3" aria-hidden="true" />
+                      {project.downloads}
+                      <span className="sr-only">crates.io downloads</span>
+                    </span>
                   )}
                 </div>
-
-                <p className="mt-2">{project.description}</p>
-
-                <div className="mt-8 grid grid-cols-2 gap-5">
-                  {project.liveLink != '' ?
+                <Image
+                  className="size-16 shrink-0 object-cover dark:invert"
+                  src={project.icon}
+                  style={{ objectPosition: project.iconPosition }}
+                  width={project.iconPosition ? 192 : 64}
+                  height={64}
+                  sizes={project.iconPosition ? '192px' : '64px'}
+                  alt=""
+                />
+              </div>
+              <p className="mt-4 flex-1 text-sm leading-[1.75]">
+                {project.description}
+              </p>
+              <div className="mt-3 flex flex-wrap items-center gap-5">
+                <a
+                  className={PROJECT_LINK_CLASS}
+                  href={project.repoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`GitHub repository for ${project.name}`}
+                >
+                  GitHub{' '}
+                  <ArrowUpRight className="size-3.5" aria-hidden="true" />
+                </a>
+                {project.liveLink && (
                   <a
-                    className="border-border bg-secondary-background text-foreground shadow-shadow rounded-base font-base hover:translate-x-boxShadowX hover:translate-y-boxShadowY cursor-pointer border-2 px-4 py-2 text-center text-sm transition-all hover:shadow-none sm:text-base"
+                    className={PROJECT_LINK_CLASS}
                     href={project.liveLink}
                     target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${liveLabel} for ${project.name}`}
                   >
-                    Visit
+                    {liveLabel}{' '}
+                    <ArrowUpRight className="size-3.5" aria-hidden="true" />
                   </a>
-                  :
-                    <div/>
-                  }
-                  <a
-                    className="border-border bg-secondary-background text-foreground shadow-shadow rounded-base font-base hover:translate-x-boxShadowX hover:translate-y-boxShadowY cursor-pointer border-2 px-4 py-2 text-center text-sm transition-all hover:shadow-none sm:text-base"
-                    href={project.repoUrl}
-                    target="_blank"
-                  >
-                    Github
-                  </a>
-                </div>
+                )}
               </div>
-            </div>
+            </article>
           )
         })}
       </div>
