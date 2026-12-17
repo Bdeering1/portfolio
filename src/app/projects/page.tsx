@@ -4,7 +4,7 @@ import Image from 'next/image'
 import PROJECTS from '@/data/projects'
 
 const PROJECT_LINK_CLASS =
-  'inline-flex min-h-8 items-center gap-1 text-xs font-semibold underline decoration-foreground/20 underline-offset-4 hover:decoration-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring'
+  'inline-flex min-h-8 items-center gap-1 text-sm font-semibold underline decoration-foreground/20 underline-offset-4 hover:decoration-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring sm:text-base'
 
 export default function Projects() {
   return (
@@ -22,15 +22,15 @@ export default function Projects() {
             >
               <div className="flex min-h-16 items-start justify-between gap-4">
                 <div className="pt-2.5">
-                  <h2 className="font-heading text-[21px] leading-tight tracking-[-0.025em]">
+                  <h2 className="font-heading text-xl sm:text-2xl">
                     {project.name}
                   </h2>
                   {project.downloads && (
                     <span
-                      className="text-foreground/70 mt-1 inline-flex items-center gap-1 text-[11px]"
+                      className="text-foreground/70 mt-1 inline-flex items-center gap-1 text-sm"
                       title="crates.io downloads"
                     >
-                      <Download className="size-3" aria-hidden="true" />
+                      <Download className="size-3.5" aria-hidden="true" />
                       {project.downloads}
                       <span className="sr-only">crates.io downloads</span>
                     </span>
@@ -46,7 +46,7 @@ export default function Projects() {
                   alt=""
                 />
               </div>
-              <p className="mt-4 flex-1 text-sm leading-[1.75]">
+              <p className="mt-4 flex-1 text-base sm:text-lg">
                 {project.description}
               </p>
               <div className="mt-3 flex flex-wrap items-center gap-5">
@@ -57,8 +57,7 @@ export default function Projects() {
                   rel="noopener noreferrer"
                   aria-label={`GitHub repository for ${project.name}`}
                 >
-                  GitHub{' '}
-                  <ArrowUpRight className="size-3.5" aria-hidden="true" />
+                  GitHub <ArrowUpRight className="size-4" aria-hidden="true" />
                 </a>
                 {project.liveLink && (
                   <a
@@ -69,7 +68,7 @@ export default function Projects() {
                     aria-label={`${liveLabel} for ${project.name}`}
                   >
                     {liveLabel}{' '}
-                    <ArrowUpRight className="size-3.5" aria-hidden="true" />
+                    <ArrowUpRight className="size-4" aria-hidden="true" />
                   </a>
                 )}
               </div>
