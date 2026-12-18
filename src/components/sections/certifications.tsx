@@ -1,5 +1,3 @@
-import { Link } from 'next-view-transitions'
-
 import CERTIFICATIONS from '@/data/certifications'
 
 export default function Certifications() {

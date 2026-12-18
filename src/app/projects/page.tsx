@@ -1,7 +1,7 @@
 import { SiGithub, SiRust } from '@icons-pack/react-simple-icons'
 import { Download, Globe } from 'lucide-react'
-import Image from 'next/image'
 
+import { ProjectIcon } from '@/components/icons/projects'
 import PROJECTS from '@/data/projects'
 
 function ProjectLink({
@@ -81,13 +81,9 @@ export default function Projects() {
                   )}
                 </div>
               </div>
-              <Image
+              <ProjectIcon
                 className="size-20 shrink-0 sm:size-28 dark:invert-90"
-                src={project.icon}
-                width={112}
-                height={112}
-                sizes="(min-width: 640px) 112px, 80px"
-                alt=""
+                name={project.icon}
               />
             </article>
           )

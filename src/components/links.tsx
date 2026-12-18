@@ -1,9 +1,4 @@
-import {
-  Tooltip,
-  TooltipContent,
-  TooltipProvider,
-  TooltipTrigger,
-} from '@/components/ui/tooltip'
+import { Tooltip } from '@/components/ui/tooltip'
 import {
   IconType,
   SiGithub,
@@ -34,16 +29,11 @@ export default function Links() {
     <div className="mr-auto mt-20 flex w-full flex-wrap items-center gap-10">
       {links.map((link, id) => {
         return (
-          <a target="_blank" key={id} href={link.href}>
-            <TooltipProvider key={id}>
-              <Tooltip>
-                <TooltipTrigger asChild>
-                  <link.icon title="" />
-                </TooltipTrigger>
-                <TooltipContent>{link.name}</TooltipContent>
-              </Tooltip>
-            </TooltipProvider>
-          </a>
+          <Tooltip key={id} label={link.name}>
+            <a target="_blank" href={link.href}>
+              <link.icon title="" />
+            </a>
+          </Tooltip>
         )
       })}
     </div>
