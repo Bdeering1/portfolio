@@ -61,6 +61,9 @@ export default function Projects() {
                     </span>
                   )}
                 </div>
+                <p className="text-foreground/60 mt-1 text-sm">
+                  {project.stack.join(' · ')}
+                </p>
                 <p className="mt-4 text-base text-pretty sm:text-lg">
                   {project.description}
                 </p>
