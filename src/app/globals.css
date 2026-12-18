@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import "tw-animate-css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -70,5 +69,78 @@
 
   h1, h2, h3, h4, h5, h6{
     @apply font-heading;
+  }
+}
+
+::view-transition-group(*),
+::view-transition-old(*),
+::view-transition-new(*) {
+  animation-duration: 120ms;
+}
+
+/* The nav has its own snapshot, so it stays solid while the page underneath fades. */
+::view-transition-old(nav) {
+  display: none;
+}
+
+::view-transition-new(nav) {
+  animation: none;
+}
+
+/* Anchor positioning centres each tooltip above its trigger and shifts or flips it to stay on screen. */
+[data-tooltip] > :first-child {
+  anchor-name: var(--tooltip-anchor);
+}
+
+[data-tooltip] > [role='tooltip'] {
+  position: fixed;
+  position-anchor: var(--tooltip-anchor);
+  position-area: top;
+  position-try-fallbacks: flip-block;
+  width: max-content;
+  margin-bottom: 4px;
+  display: none;
+  opacity: 0;
+  scale: 0.95;
+  transform-origin: bottom;
+  transition:
+    opacity 150ms ease,
+    scale 150ms ease,
+    translate 150ms ease,
+    display 150ms ease allow-discrete;
+}
+
+@media (hover: hover) {
+  [data-tooltip]:not([data-dismissed]):hover > [role='tooltip'] {
+    display: block;
+    opacity: 1;
+    scale: 1;
+  }
+}
+
+[data-tooltip]:not([data-dismissed]):has(:focus-visible) > [role='tooltip'] {
+  display: block;
+  opacity: 1;
+  scale: 1;
+}
+
+@starting-style {
+  [data-tooltip]:not([data-dismissed]):is(:hover, :has(:focus-visible)) > [role='tooltip'] {
+    opacity: 0;
+    scale: 0.95;
+    translate: 0 0.5rem;
+  }
+}
+
+@supports not (position-area: top) {
+  [data-tooltip] {
+    position: relative;
+  }
+
+  [data-tooltip] > [role='tooltip'] {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
   }
 }

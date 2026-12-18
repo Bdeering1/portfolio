@@ -4,6 +4,7 @@ import './globals.css'
 import Nav from '@/components/nav'
 import { ViewTransitions } from 'next-view-transitions'
 import { ThemeProvider } from '@/components/theme-provider'
+import { TooltipDismiss } from '@/components/ui/tooltip-dismiss'
 
 const montserrat = Montserrat({ subsets: ['latin'] })
 
@@ -23,6 +24,7 @@ export default function RootLayout({
         <body className={montserrat.className}>
           <ThemeProvider attribute="class" disableTransitionOnChange>
             <Nav />
+            <TooltipDismiss />
             <div className="text-foreground mx-auto w-[750px] max-w-full px-5 pt-28 pb-10">
               {children}
             </div>
