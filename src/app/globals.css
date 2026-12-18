@@ -72,21 +72,6 @@
   }
 }
 
-::view-transition-group(*),
-::view-transition-old(*),
-::view-transition-new(*) {
-  animation-duration: 120ms;
-}
-
-/* The nav has its own snapshot, so it stays solid while the page underneath fades. */
-::view-transition-old(nav) {
-  display: none;
-}
-
-::view-transition-new(nav) {
-  animation: none;
-}
-
 /* Anchor positioning centres each tooltip above its trigger and shifts or flips it to stay on screen. */
 [data-tooltip] > :first-child {
   anchor-name: var(--tooltip-anchor);
