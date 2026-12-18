@@ -20,7 +20,7 @@ export default function RootLayout({
   return (
     <html suppressHydrationWarning lang="en">
       <body className={montserrat.className}>
-        <ThemeProvider attribute="class" disableTransitionOnChange>
+        <ThemeProvider attribute="class">
           <Nav />
           <TooltipDismiss />
           <div className="text-foreground mx-auto w-[750px] max-w-full px-5 pt-28 pb-10">
