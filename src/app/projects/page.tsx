@@ -82,16 +82,11 @@ export default function Projects() {
                 </div>
               </div>
               <Image
-                className="size-20 shrink-0 object-cover sm:size-28 dark:invert-90"
+                className="size-20 shrink-0 sm:size-28 dark:invert-90"
                 src={project.icon}
-                style={{ objectPosition: project.iconPosition }}
-                width={project.iconPosition ? 336 : 112}
+                width={112}
                 height={112}
-                sizes={
-                  project.iconPosition
-                    ? '(min-width: 640px) 336px, 240px'
-                    : '(min-width: 640px) 112px, 80px'
-                }
+                sizes="(min-width: 640px) 112px, 80px"
                 alt=""
               />
             </article>

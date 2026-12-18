@@ -2,7 +2,6 @@ const PROJECTS: {
   name: string
   description: string
   icon: string
-  iconPosition?: string
   repoUrl: string
   liveLink: string
   downloads?: string
@@ -22,17 +21,14 @@ const PROJECTS: {
 
     liveLink: 'https://crates.io/crates/polykill',
     downloads: '30k+',
-    icon: '/project-icons/approved-emblems.png',
-    iconPosition: 'center',
+    icon: '/project-icons/polykill.png',
     repoUrl: 'https://github.com/Bdeering1/polykill',
   },
   {
     name: 'Lemur',
     description: 'Interpreted programming language written in Go, with a hand-written lexer, parser, AST, and tree-walking interpreter.',
     liveLink: '',
-    icon: '/project-icons/approved-emblems.png',
-    // The Lemur emblem sits left of centre in the sheet's right third.
-    iconPosition: '97%',
+    icon: '/project-icons/lemur.png',
     repoUrl: 'https://github.com/Bdeering1/lemur-lang',
   },
   {
