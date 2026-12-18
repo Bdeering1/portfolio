@@ -33,13 +33,13 @@ export default function Projects() {
   return (
     <div>
       <h1 className="font-heading mb-8 text-2xl sm:text-4xl">Projects</h1>
-      <div className="grid grid-cols-1 gap-y-7 min-[601px]:gap-y-9">
+      <div className="grid grid-cols-1 gap-y-12 min-[601px]:gap-y-14">
         {PROJECTS.map((project) => {
           const isCrate = project.liveLink.includes('crates.io')
           const liveLabel = isCrate ? 'crates.io' : 'Try it'
           return (
             <article
-              className="border-foreground/20 flex min-w-0 items-center gap-5 border-t pt-5 sm:gap-8"
+              className="flex min-w-0 items-center gap-5 sm:gap-8"
               key={project.repoUrl}
             >
               <div className="flex min-w-0 flex-1 flex-col items-start">
@@ -77,7 +77,7 @@ export default function Projects() {
                 </div>
               </div>
               <Image
-                className="size-20 shrink-0 translate-y-1 object-cover min-[601px]:translate-y-2 sm:size-28 dark:invert-90"
+                className="size-20 shrink-0 object-cover sm:size-28 dark:invert-90"
                 src={project.icon}
                 style={{ objectPosition: project.iconPosition }}
                 width={project.iconPosition ? 336 : 112}
