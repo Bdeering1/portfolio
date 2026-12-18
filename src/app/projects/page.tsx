@@ -43,19 +43,24 @@ export default function Projects() {
               key={project.repoUrl}
             >
               <div className="flex min-w-0 flex-1 flex-col items-start">
-                <h2 className="font-heading text-xl sm:text-2xl">
-                  {project.name}
-                </h2>
-                {project.downloads && (
-                  <span
-                    className="text-foreground/70 mt-1 inline-flex items-center gap-1 text-sm"
-                    title="crates.io downloads"
-                  >
-                    <Download className="size-3.5" aria-hidden="true" />
-                    {project.downloads}
-                    <span className="sr-only">crates.io downloads</span>
-                  </span>
-                )}
+                <div className="flex items-baseline gap-3">
+                  <h2 className="font-heading text-xl sm:text-2xl">
+                    {project.name}
+                  </h2>
+                  {project.downloads && (
+                    <span
+                      className="text-foreground/70 text-sm"
+                      title="crates.io downloads"
+                    >
+                      <Download
+                        className="mr-1 inline size-3.5 align-[-0.125em]"
+                        aria-hidden="true"
+                      />
+                      {project.downloads}
+                      <span className="sr-only">crates.io downloads</span>
+                    </span>
+                  )}
+                </div>
                 <p className="mt-4 text-base text-pretty sm:text-lg">
                   {project.description}
                 </p>
