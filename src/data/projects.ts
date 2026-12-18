@@ -6,7 +6,6 @@ const PROJECTS: {
   repoUrl: string
   liveLink: string
   downloads?: string
-  stack: string[]
 }[] = [
   {
     name: 'Golem',
@@ -15,7 +14,6 @@ const PROJECTS: {
     liveLink: '',
     icon: '/project-icons/golem.png',
     repoUrl: 'https://github.com/Bdeering1/golem',
-    stack: ['Rust', 'Python'],
   },
   {
     name: 'Polykill',
@@ -27,7 +25,6 @@ const PROJECTS: {
     icon: '/project-icons/approved-emblems.png',
     iconPosition: 'center',
     repoUrl: 'https://github.com/Bdeering1/polykill',
-    stack: ['Rust'],
   },
   {
     name: 'Lemur',
@@ -37,7 +34,6 @@ const PROJECTS: {
     // The Lemur emblem sits left of centre in the sheet's right third.
     iconPosition: '97%',
     repoUrl: 'https://github.com/Bdeering1/lemur-lang',
-    stack: ['Go'],
   },
   {
     name: 'Mandelbrot',
@@ -45,7 +41,6 @@ const PROJECTS: {
     liveLink: '',
     icon: '/project-icons/mandelbrot.png',
     repoUrl: 'https://github.com/Bdeering1/mandelbrot',
-    stack: ['C#', 'Blazor'],
   },
   {
     name: 'Lucida',
@@ -53,7 +48,6 @@ const PROJECTS: {
     liveLink: '',
     icon: '/project-icons/lucida.png',
     repoUrl: 'https://github.com/Bdeering1/lucida',
-    stack: ['TypeScript', 'Node.js'],
   },
   {
     name: 'Visual Sorting',
@@ -61,7 +55,6 @@ const PROJECTS: {
     liveLink: 'https://bdeering1.github.io/visual-sorting/',
     icon: '/project-icons/visual-sorting.png',
     repoUrl: 'https://github.com/Bdeering1/visual-sorting',
-    stack: ['React', 'Redux'],
   }
 ]
 
