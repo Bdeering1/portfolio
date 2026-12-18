@@ -10,7 +10,7 @@ const PROJECTS: {
   {
     name: 'Golem',
     description:
-      'Queue and chain coding agent sessions using a scriptable CLI.',
+      'Meta-harness orchestration layer for coding agents. Facilitates agent task scheduling and dynamic pipelines.',
     liveLink: '',
     icon: '/project-icons/golem.png',
     repoUrl: 'https://github.com/Bdeering1/golem',
@@ -18,7 +18,7 @@ const PROJECTS: {
   {
     name: 'Polykill',
     description:
-      'Remove dependencies and build artifacts from unused local projects.',
+      'Cross-platform utility to free disk space by removing unwanted dependencies and build artifacts.',
 
     liveLink: 'https://crates.io/crates/polykill',
     downloads: '30k+',
@@ -28,7 +28,7 @@ const PROJECTS: {
   },
   {
     name: 'Lemur',
-    description: 'Experimental programming language written in Go.',
+    description: 'Interpreted programming language written in Go, with a hand-written lexer, parser, AST, and tree-walking interpreter.',
     liveLink: '',
     icon: '/project-icons/approved-emblems.png',
     // The Lemur emblem sits left of centre in the sheet's right third.
@@ -37,32 +37,25 @@ const PROJECTS: {
   },
   {
     name: 'Mandelbrot',
-    description: 'Compute and view the Mandelbrot set at any depth.',
+    description: 'Renderer and viewer for the Mandelbrot set. Supports infinite zoom through arbitrary precision floating points. ',
     liveLink: '',
     icon: '/project-icons/mandelbrot.png',
     repoUrl: 'https://github.com/Bdeering1/mandelbrot',
   },
   {
     name: 'Lucida',
-    description: 'Learn from a didactic chess engine.',
+    description: 'UCI compliant chess engine developed from scratch using Typescript and Node.',
     liveLink: '',
     icon: '/project-icons/lucida.png',
     repoUrl: 'https://github.com/Bdeering1/lucida',
   },
   {
     name: 'Visual Sorting',
-    description: 'Visualize and interact with common sorting algorithms.',
+    description: 'A visual demonstration of common sorting algorithms developed with React and Redux.',
     liveLink: 'https://bdeering1.github.io/visual-sorting/',
     icon: '/project-icons/visual-sorting.png',
     repoUrl: 'https://github.com/Bdeering1/visual-sorting',
-  },
-  {
-    name: 'Console Menu',
-    description: 'Create beautiful console menus in rust.',
-    liveLink: 'https://crates.io/crates/console-menu',
-    icon: '/project-icons/console-menu.png',
-    repoUrl: 'https://github.com/Bdeering1/console-menu',
-  },
+  }
 ]
 
 export default PROJECTS
