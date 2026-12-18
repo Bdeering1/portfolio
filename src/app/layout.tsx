@@ -8,6 +8,7 @@ import { TooltipDismiss } from '@/components/ui/tooltip-dismiss'
 const montserrat = Montserrat({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://bryndeering.dev'),
   title: 'Bryn Deering',
   description: 'My digital portfolio'
 }
