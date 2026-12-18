@@ -17,7 +17,7 @@ function ProjectLink({
 }) {
   return (
     <a
-      className="rounded-base border-foreground/20 text-foreground/75 hover:border-foreground/60 hover:text-foreground focus-visible:outline-ring hover:shadow-foreground/60 inline-flex items-center gap-2 border px-3 py-1 text-sm transition duration-200 ease-out *:size-4 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[2px_2px_0_0_var(--foreground)] focus-visible:outline-2 focus-visible:outline-offset-2 motion-reduce:transition-none sm:text-base"
+      className="rounded-base text-foreground/75 decoration-foreground/30 hover:text-foreground hover:decoration-foreground focus-visible:outline-ring inline-flex items-center gap-1.5 text-sm underline underline-offset-4 transition-colors duration-200 ease-out *:size-4 focus-visible:outline-2 focus-visible:outline-offset-2 motion-reduce:transition-none sm:text-base"
       href={href}
       target="_blank"
       rel="noopener noreferrer"
@@ -64,7 +64,7 @@ export default function Projects() {
                 <p className="mt-4 text-base text-pretty sm:text-lg">
                   {project.description}
                 </p>
-                <div className="mt-3 flex flex-wrap items-center gap-3">
+                <div className="mt-3 flex flex-wrap items-center gap-5">
                   <ProjectLink
                     href={project.repoUrl}
                     label="GitHub"
