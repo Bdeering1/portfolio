@@ -18,7 +18,6 @@ const PROJECTS: {
     name: 'Polykill',
     description:
       'Cross-platform utility to free disk space by removing unwanted dependencies and build artifacts.',
-
     liveLink: 'https://crates.io/crates/polykill',
     downloads: '30k+',
     icon: '/project-icons/polykill.png',
@@ -26,32 +25,36 @@ const PROJECTS: {
   },
   {
     name: 'Lemur',
-    description: 'Interpreted programming language written in Go, with a hand-written lexer, parser, AST, and tree-walking interpreter.',
+    description:
+      'Interpreted programming language written in Go, with a hand-written lexer, parser, AST, and tree-walking interpreter.',
     liveLink: '',
     icon: '/project-icons/lemur.png',
     repoUrl: 'https://github.com/Bdeering1/lemur-lang',
   },
   {
     name: 'Mandelbrot',
-    description: 'Renderer and viewer for the Mandelbrot set. Supports infinite zoom through arbitrary precision floating points. ',
+    description:
+      'Renderer and viewer for the Mandelbrot set. Supports infinite zoom through arbitrary precision floating points.',
     liveLink: '',
     icon: '/project-icons/mandelbrot.png',
     repoUrl: 'https://github.com/Bdeering1/mandelbrot',
   },
   {
     name: 'Lucida',
-    description: 'UCI compliant chess engine developed from scratch using Typescript and Node.',
+    description:
+      'UCI compliant chess engine developed from scratch using Typescript and Node.',
     liveLink: '',
     icon: '/project-icons/lucida.png',
     repoUrl: 'https://github.com/Bdeering1/lucida',
   },
   {
     name: 'Visual Sorting',
-    description: 'A visual demonstration of common sorting algorithms developed with React and Redux.',
+    description:
+      'A visual demonstration of common sorting algorithms developed with React and Redux.',
     liveLink: 'https://bdeering1.github.io/visual-sorting/',
     icon: '/project-icons/visual-sorting.png',
     repoUrl: 'https://github.com/Bdeering1/visual-sorting',
-  }
+  },
 ]
 
 export default PROJECTS
