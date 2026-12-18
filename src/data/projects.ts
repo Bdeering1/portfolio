@@ -1,7 +1,9 @@
+import type { ProjectIconName } from '@/components/icons/projects'
+
 const PROJECTS: {
   name: string
   description: string
-  icon: string
+  icon: ProjectIconName
   repoUrl: string
   liveLink: string
   downloads?: string
@@ -11,7 +13,7 @@ const PROJECTS: {
     description:
       'Meta-harness orchestration layer for coding agents. Facilitates agent task scheduling and dynamic pipelines.',
     liveLink: '',
-    icon: '/project-icons/golem.png',
+    icon: 'golem',
     repoUrl: 'https://github.com/Bdeering1/golem',
   },
   {
@@ -20,7 +22,7 @@ const PROJECTS: {
       'Cross-platform utility to free disk space by removing unwanted dependencies and build artifacts.',
     liveLink: 'https://crates.io/crates/polykill',
     downloads: '30k+',
-    icon: '/project-icons/polykill.png',
+    icon: 'polykill',
     repoUrl: 'https://github.com/Bdeering1/polykill',
   },
   {
@@ -28,7 +30,7 @@ const PROJECTS: {
     description:
       'Interpreted programming language written in Go, with a hand-written lexer, parser, AST, and tree-walking interpreter.',
     liveLink: '',
-    icon: '/project-icons/lemur.png',
+    icon: 'lemur',
     repoUrl: 'https://github.com/Bdeering1/lemur-lang',
   },
   {
@@ -36,7 +38,7 @@ const PROJECTS: {
     description:
       'Renderer and viewer for the Mandelbrot set. Supports infinite zoom through arbitrary precision floating points.',
     liveLink: '',
-    icon: '/project-icons/mandelbrot.png',
+    icon: 'mandelbrot',
     repoUrl: 'https://github.com/Bdeering1/mandelbrot',
   },
   {
@@ -44,7 +46,7 @@ const PROJECTS: {
     description:
       'UCI compliant chess engine developed from scratch using Typescript and Node.',
     liveLink: '',
-    icon: '/project-icons/lucida.png',
+    icon: 'lucida',
     repoUrl: 'https://github.com/Bdeering1/lucida',
   },
   {
@@ -52,7 +54,7 @@ const PROJECTS: {
     description:
       'A visual demonstration of common sorting algorithms developed with React and Redux.',
     liveLink: 'https://bdeering1.github.io/visual-sorting/',
-    icon: '/project-icons/visual-sorting.png',
+    icon: 'visual-sorting',
     repoUrl: 'https://github.com/Bdeering1/visual-sorting',
   },
 ]
