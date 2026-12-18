@@ -10,13 +10,13 @@ export function TooltipDismiss() {
       if (event instanceof KeyboardEvent && event.key !== 'Escape') return
 
       const openTriggers = document.querySelectorAll(
-        '[data-tooltip]:not([data-dismissed]):is(:hover, :focus-within)',
+        '[data-tooltip]:not([data-dismissed]):is(:hover, :has(:focus-visible))',
       )
       for (const trigger of openTriggers) {
         const listeners = new AbortController()
         // Stay dismissed until the trigger is neither hovered nor focused, so leaving one way doesn't reopen it.
         const restore = () => {
-          if (trigger.matches(':hover, :focus-within')) return
+          if (trigger.matches(':hover, :has(:focus-visible)')) return
           trigger.removeAttribute(DISMISSED_ATTRIBUTE)
           listeners.abort()
         }
