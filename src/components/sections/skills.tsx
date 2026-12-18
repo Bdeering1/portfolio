@@ -1,11 +1,7 @@
-import SKILLS from '@/data/skills'
+import '@/components/icons/skill-icons.css'
+import SKILLS, { skillIconClass } from '@/data/skills'
 
-import {
-  Tooltip,
-  TooltipContent,
-  TooltipProvider,
-  TooltipTrigger,
-} from '@/components/ui/tooltip'
+import { Tooltip } from '@/components/ui/tooltip'
 
 export default function Skills() {
   return (
@@ -22,14 +18,12 @@ export default function Skills() {
             <div className="mb-10 flex flex-wrap gap-5">
               {item.skills.map((skill, id) => {
                 return (
-                  <TooltipProvider key={id}>
-                    <Tooltip>
-                      <TooltipTrigger asChild>
-                        <skill.icon className="h-8 w-8" title="" />
-                      </TooltipTrigger>
-                      <TooltipContent>{skill.skill}</TooltipContent>
-                    </Tooltip>
-                  </TooltipProvider>
+                  <Tooltip key={id} label={skill.skill}>
+                    <span
+                      className={`skill-icon ${skillIconClass(skill.skill)} h-8 w-8`}
+                      role="img"
+                    />
+                  </Tooltip>
                 )
               })}
             </div>
