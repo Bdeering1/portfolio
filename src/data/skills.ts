@@ -36,6 +36,10 @@ import {
 
 import { SiClaude } from '@/components/icons/claude'
 
+export function skillIconId(skill: string) {
+  return skill.toLowerCase().replace(/[^a-z0-9]+/g, '-')
+}
+
 const SKILLS: { field: string; skills: { skill: string; icon: IconType; color?: string }[] }[] =
   [
     {
