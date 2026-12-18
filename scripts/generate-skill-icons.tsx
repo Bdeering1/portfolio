@@ -31,8 +31,9 @@ function spriteUrl(color: string) {
 // the per-icon GPU work that masks add to every theme toggle. Each class shifts to its icon.
 const percent = (value: number) => `${+(value * 100).toFixed(4)}%`
 const iconClasses = skills.map(({ skill }) => skillIconClass(skill))
-if (new Set(iconClasses).size !== iconClasses.length) {
-  throw new Error(`Skill names map to duplicate icon classes: ${iconClasses.join(', ')}`)
+const duplicateClasses = iconClasses.filter((iconClass, index) => iconClasses.indexOf(iconClass) !== index)
+if (duplicateClasses.length) {
+  throw new Error(`Skill names map to duplicate icon classes: ${duplicateClasses.join(', ')}`)
 }
 
 const iconRules = iconClasses.map(
