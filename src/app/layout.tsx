@@ -2,7 +2,6 @@ import type { Metadata } from 'next'
 import { Montserrat } from 'next/font/google'
 import './globals.css'
 import Nav from '@/components/nav'
-import skillIcons from '@/components/icons/skill-icons.svg'
 import { ThemeProvider } from '@/components/theme-provider'
 import { TooltipDismiss } from '@/components/ui/tooltip-dismiss'
 
@@ -21,7 +20,6 @@ export default function RootLayout({
   return (
     <html suppressHydrationWarning lang="en">
       <body className={montserrat.className}>
-        <link rel="prefetch" href={skillIcons.src} as="image" />
         <ThemeProvider attribute="class" disableTransitionOnChange>
           <Nav />
           <TooltipDismiss />
